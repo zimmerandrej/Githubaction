@@ -6,4 +6,10 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Display some Text
-              run: echo "Some Text"
+              run: echo "Some Text"^
+            - name: Command in Multiline
+              run: |
+                node -v
+                npm -v
+
+
